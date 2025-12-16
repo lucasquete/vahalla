@@ -1,13 +1,12 @@
 "use client";
-import { useEffect, useState } from "react";
-import { useParams } from "next/navigation";
-import React from "react";
-import axios from "axios";
-import Title from "@/app/components/Title";
-import Loading from "@/app/components/Loading";
 import Error from "@/app/components/Error";
+import Loading from "@/app/components/Loading";
 import Pagination from "@/app/components/Pagination";
 import SearchCard from "@/app/components/SearchCard";
+import Title from "@/app/components/Title";
+import axios from "axios";
+import { useParams } from "next/navigation";
+import { useEffect, useState } from "react";
 
 const Page = () => {
   const API_KEY = process.env.NEXT_PUBLIC_TMDB_API_KEY;
